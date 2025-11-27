@@ -27,6 +27,8 @@
             <th>ID</th>
             <th>Nome da editora</th>
             <th>Sede Editora</th>
+            <th>Editar</th>
+            <th>Deletar</th>
         <tr>
         <?php
     require_once('conexao.php');
@@ -40,8 +42,11 @@
             echo"<td>" . $linha['id_Editora']. "</td>";
             echo"<td>" . $linha['Nome_Editora']. "</td>";
             echo"<td>" . $linha['Sede_Editora']. "</td>";
+            
+            $IdUsuario = $linha['id_Editora'];
+            echo "<td>" . "<a href=edicao.php?id_Editora=$IdUsuario>Editar" . "</a></td>";
+            echo "<td>" . "<a href=Deleta.php?id_Editora=$IdUsuario>Deletar" . "</a></td>";
             echo"<tr>";
-
         }
         
     }

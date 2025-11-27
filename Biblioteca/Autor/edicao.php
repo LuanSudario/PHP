@@ -3,14 +3,14 @@ require_once ('conexao.php');
     if(isset($_POST['nome']) && isset($_POST['nacio'])){
         $nome= $_POST['nome'];
         $nacio= $_POST['nacio'];
-        $IdUsuario = $_GET['id_Autor'];
+        $IdUsuario = $_GET['id'];
     
-$sql= "UPDATE usuarios SET nome = '$nome', Nacio_Autor = '$nacio' WHERE id = '$IdUsuario'";
+$sql= "UPDATE autores SET Nome_Autor = '$nome', Nacio_Autor = '$nacio' WHERE id_Autor = '$IdUsuario'";
 $resultado = mysqli_query($conexao, $sql);
 
 if($resultado){
 echo "certo";
-header("Location: index.php");
+header("Location: Autor.php");
 }else{
     echo"errado";
     echo mysqli_error($conexao);
@@ -32,8 +32,8 @@ header("Location: index.php");
 <?php
     
     
-    $IdUsuario = $_GET['Autor_id'];
-    $sql = "SELECT * FROM usuarios WHERE Autor_id = $IdUsuario";
+    $IdUsuario = $_GET['id_Autor'];
+    $sql = "SELECT * FROM autores WHERE id_Autor = $IdUsuario";
     $resultado = mysqli_query($conexao, $sql);
 
     if (mysqli_num_rows($resultado) > 0){
