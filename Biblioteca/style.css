@@ -1,0 +1,74 @@
+body{
+    margin: 0;
+    background-color: aliceblue;
+}
+
+header{
+    background-color: darkred;
+    text-align: center;
+    width: 100%;
+
+    position: fixed;
+    top: 0px;
+    z-index: 10000000;
+}
+
+a{
+    color: white;
+}
+.links{
+    display: inline-block;
+    
+    padding: 0 6em;
+    border-left: 0.1em white solid;
+    border-right: 0.1em white solid;
+    font-family: fantasy;
+   
+    text-decoration: none;
+}
+
+a:hover{
+    color: darkblue;
+}
+
+
+h1{
+    color: white;
+    border-bottom: 0.05em white solid;
+    margin: 0;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+.banner{
+    background-image: url('library.jpg');
+    background-size: cover;
+    background-position: center;
+    margin-top: 2rem;
+    height: 50rem;
+}
+
+.novas{
+    position: relative;
+    margin: 0 auto;
+    margin-top: 5rem;
+    color: white;
+    text-align: center;
+    
+}
+.boas{
+    text-align: center;
+    font-family: fantasy;
+}
+
+.rodape {
+    background-color: darkred;
+    height: 3em;
+    width: 100%;
+    text-align: left;
+}
+h3{
+    color: white;
+}
+h2{
+    color: white;
+}

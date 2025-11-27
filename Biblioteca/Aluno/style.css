@@ -1,0 +1,53 @@
+table{
+    border-collapse: collapse;
+    border-radius: 0.5em;
+    overflow: hidden;
+    
+    
+
+}
+
+td, th{
+    padding: 1em;
+}
+th{font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+font-size: 1.5em;}
+td{font-family: 'PT Serif', serif;
+font-size: 1.2em;}
+
+tr:nth-child(odd) {
+    background-color: #EB776D;
+}
+tr:nth-child(even){
+    background-color: lightgray ;
+}
+
+tr {
+    opacity: 0.8;
+}
+tr:hover{
+    opacity: 1;
+}
+
+body{
+    background-color: aliceblue;
+}
+
+.consulta{
+    width: 610px;
+    margin: 0 auto;
+    text-align: center;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 2px 2px 2px 2px aliceblue;
+    padding: 5px 0px 15px 15px;
+}
+.cadastro{
+    width: 400px;
+    margin: 0 auto;
+    text-align: center;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 2px 2px 2px 2px aliceblue;
+    padding: 0px 10px 15px 15px;
+}
