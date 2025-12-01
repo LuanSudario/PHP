@@ -45,7 +45,7 @@
             
             $IdUsuario = $linha['id_Editora'];
             echo "<td>" . "<a href=edicao.php?id_Editora=$IdUsuario>Editar" . "</a></td>";
-            echo "<td>" . "<a href=Deleta.php?id_Editora=$IdUsuario>Deletar" . "</a></td>";
+            echo "<td>" . "<a href=deletar.php?id_Editora=$IdUsuario>Deletar" . "</a></td>";
             echo"<tr>";
         }
         

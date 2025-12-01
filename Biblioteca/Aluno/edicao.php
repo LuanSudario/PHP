@@ -1,6 +1,7 @@
 <?php
 require_once ('conexao.php');
     if(isset($_POST['name']) && isset($_POST['email']) && isset($_POST['tele'])){
+        echo "oi";
         $nome= $_POST['name'];
         $email= $_POST['email'];
         $tele= $_POST['tele'];
@@ -46,15 +47,16 @@ header("Location: Aluno.php");
     }
     ?>
     <div class="cadastro">
+        <?php echo var_dump($_POST); ?>
     <form action="edicao.php?id=<?=$IdUsuario ?>" method="POST">
         <label for="nome">Nome do Aluno:</label>
-        <input type=text name="name" id="name" value='<?=$linha['name'] ?>'>
+        <input type=text name="name" id="name" value='<?=$linha['Nome_Aluno'] ?>'>
         <br>
         <label for="email">Email do Aluno:</label>
-        <input type="email" name="email" id="email" value='<?=$linha['email'] ?>'>
+        <input type="email" name="email" id="email" value='<?=$linha['Email_Aluno'] ?>'>
         <br>
         <label for="tele">Telefone do Aluno:</label>
-        <input type="text" name="tele" id="tele" value='<?=$linha['tele'] ?>'>
+        <input type="text" name="tele" id="tele" value='<?=$linha['Telefo_Aluno']; ?>'>
         <br>
         <input type="submit" value="Editar">
     </form>

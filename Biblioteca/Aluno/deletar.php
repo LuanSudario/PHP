@@ -11,7 +11,7 @@
             echo "certo";
             header ("Location: Aluno.php");
         }else{
-            echo "erro".msqli_error($conexao);
+            echo "erro".mysqli_error($conexao);
         }
     }else{
         //header("location: index.php");

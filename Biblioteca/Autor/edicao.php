@@ -47,10 +47,10 @@ header("Location: Autor.php");
     <div class="cadastro">
     <form action="edicao.php?id=<?=$IdUsuario ?>" method="POST">
         <label for="nome">Nome do Autor:</label>
-        <input type=text name="nome" id="nome" value='<?=$linha['nome'] ?>'>
+        <input type=text name="nome" id="nome" value='<?=$linha['Nome_Autor'] ?>'>
         <br>
         <label for=""email">Nacionalidade do Autor:</label>
-        <input type="text" name="nacio" id="nacio" value='<?=$linha['nacio'] ?>'>
+        <input type="text" name="nacio" id="nacio" value='<?=$linha['Nacio_Autor'] ?>'>
         <br>
         <input type="submit" value="Editar">
     </form>
