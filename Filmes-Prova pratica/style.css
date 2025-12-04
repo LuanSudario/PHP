@@ -1,0 +1,103 @@
+body{
+    margin: 0px;
+    background-color: #F8F8FF;
+}
+.menu{
+    background-color: #99CD85;
+    color: white;
+    height: 10rem;
+    border-bottom-left-radius: 2rem;
+    border-bottom-right-radius: 2rem;
+    text-align: center;
+    position: fixed;
+    top: 0px;
+    font-family: Cagliostro;
+    z-index: 10000000;
+    width: 100%;
+    margin-bottom: 5rem;
+    border: solid gold 0.1px;
+    h1{
+        margin-top:0px;
+        font-size: 4rem;
+        padding-top: 0.5em;
+        color: white;
+    }
+}
+.cadastro{
+    background-color: #99CD85;
+    width: 45rem;
+    margin: 0 auto;
+    text-align: center;
+    border-radius: 1rem;
+    height: 40rem;
+}
+@font-face {
+    font-family: Cagliostro;
+    src: url(Cagliostro-Regular.ttf);
+}
+h2{
+    margin-top: 15rem;
+    font-family: Cagliostro;
+    color: white;
+    font-size: 3em;    
+}
+label{
+    color: white;
+    font-family: Cagliostro;
+    font-size: 1.5em
+}
+ .simples{
+    width: 20em;
+    height: 3em;
+ }
+ .grande{
+    width: 30em;
+    height: 30  em;
+ }
+ .Botao{
+    width: 15em;
+    height: 7em;
+    border-color: gold solid 2px;
+    font-family: Cagliostro;
+    color: black;
+    background-color: whitesmoke;
+ }
+
+ .Botao:hover{
+    background-color: green;
+    color: #F8F8FF;
+ }
+
+ tr{
+    height: 5em;
+   
+ }
+
+th{
+    font-family: Cagliostro;
+    font-size: 1.5em;
+}
+td{
+    border-bottom: 5px solid gray;
+    border-radius: 1em;
+    font-family: Arial, Helvetica, sans-serif;
+}
+td:hover{
+    border: gold solid 0.1em;
+    border-radius: 1em;
+}
+
+a{
+    color: #99CD85;
+}
+a:hover{
+    color: gold;
+}
+
+h1{
+    text-align: center;
+    width: 0 auto;
+    font-size: 3rem;
+    font-family: Cagliostro;
+    color: goldenrod;
+}

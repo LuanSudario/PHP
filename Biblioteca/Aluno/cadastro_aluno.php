@@ -1,15 +1,17 @@
 <?php 
     if ($_SERVER['REQUEST_METHOD'] == 'POST'){
-    $nome = $_POST['name'];
-    $email = $_POST['email'];
-    $tele = $_POST['tele'];
+    $nome = $_POST['nome'];
+    $gen = $_POST['gen'];
+    $sin = $_POST['sin'];
+    $dia = $_POST['dia'];
     
-    if (isset($nome) && !empty($nome) && isset($email) && !empty($email) && isset($tele) && !empty($tele)){
+    if (isset($nome) && !empty($nome) && isset($gen) && !empty($gen) && isset($sin) && !empty($sin) && isset($dia) && !empty($dia)){
        
-            $name_new = filter_input(INPUT_POST, 'name', FILTER_SANITIZE_STRING);
-            $email_new = filter_input(INPUT_POST, 'email', FILTER_VALIDATE_EMAIL);
-            $tele_new = filter_input(INPUT_POST,'tele', FILTER_SANITIZE_NUMBER_INT);
-            if ($email_new == TRUE && $tele_new == TRUE){
+            $nome_new = filter_input(INPUT_POST, 'nome', FILTER_SANITIZE_STRING);
+            $gen_new = filter_input(INPUT_POST, 'gen', FILTER_SANITIZE_STRING);
+            $sin_new = filter_input(INPUT_POST,'sin', FILTER_SANITIZE_STRING);
+            $dia_new = filter_input(INPUT_POST, 'dia', FILTER_VALIDADE_NUMBER_INT);
+            if ($nome_new == TRUE && $gen_new == TRUE && $sin_new == TRUE && $dia_new == TRUE){
                 echo 'validação feita com suscesso <br>';
                 require_once ('conexao.php');
                 $sql = "INSERT INTO aluno(Nome_Aluno, Email_Aluno, Telefo_Aluno) VALUES ('$name_new', '$email_new', '$tele_new')";
@@ -17,7 +19,7 @@
     
                 if($resultado){
                     echo"a inserção deu certo. <br> ";
-                    header("location: Aluno.php");
+                    header("location: index.php");
                 }
                 else{
                     echo"Ocorreu um erro na inserção. <br>". mysqli_error($conexao);
